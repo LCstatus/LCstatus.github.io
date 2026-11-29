@@ -1,7 +1,7 @@
 url: $BROWSING
-status: down
-code: 522
-responseTime: 19618
-lastUpdated: 2026-11-29T12:53:03.151Z
+status: up
+code: 200
+responseTime: 424
+lastUpdated: 2026-11-29T20:11:03.686Z
 startTime: 2023-02-27T20:58:40.000Z
 generator: Upptime <https://github.com/upptime/upptime>
