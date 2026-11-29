@@ -1,7 +1,7 @@
 url: $POSTING
-status: down
-code: 522
-responseTime: 19413
-lastUpdated: 2026-11-29T12:54:15.972Z
+status: up
+code: 200
+responseTime: 178
+lastUpdated: 2026-11-29T20:11:07.068Z
 startTime: 2023-02-27T20:58:41.000Z
 generator: Upptime <https://github.com/upptime/upptime>
